@@ -4,7 +4,7 @@ import { NextResponse } from 'next/server';
 const canonicalHost = 'consulpec.com.py';
 
 // Poner en false (y desplegar) para volver a publicar el sitio.
-const MAINTENANCE_MODE = true;
+const MAINTENANCE_MODE = false;
 const MAINTENANCE_ASSETS = ['/logo-consulpec-mark.png', '/favicon.svg'];
 
 const maintenanceHtml = `<!doctype html>
